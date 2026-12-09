@@ -1,8 +1,10 @@
 # ticket-data-analysis-dashboard
 Excel-based analysis of support ticket data using pivot tables, formulas, and dashboards to identify trends, resolution times, and key issues.
+
 ## Overview
 Analysis of support ticket data to understand ticket volume,
 resolution performance, and common issue categories.
+
 ## Dashboard Preview
 ![Dashboard](dashboard.png)
 
@@ -10,15 +12,16 @@ resolution performance, and common issue categories.
 ![Pivot Tables](pivottables.png)
 
 ## Objective
-- Identify peak ticket volumes by day/month
-- Measure average resolution time
-- Find the most frequent issue categories
-- Highlight SLA breaches or backlog problems
+- Identify peak ticket volumes by month
+- Measure average resolution time (in days)
+- Find the most frequent request categories and issue types
+- Analyze customer satisfaction rate
 
 ## Dataset
-- Source: (e.g., sample/company data, Kaggle, self-created)
-- Columns: Ticket ID, Date, Category, Priority, Status, Agent, Resolution Time
-- Rows: (number of records)
+- Source: Provided by Newton School
+- Rows: 97,497 IT support tickets (2016)
+- Sheets: Tickets, IT Agents, Dashboard, Pivot Tables, Insights
+- Columns: ID Ticket, Date (Fecha), Employee ID, Agent ID, Request Category, Issue Type, Severity, Priority, Resolution Time (Days), Satisfaction Rate)
 
 ## Tools & Techniques Used
 - Microsoft Excel
