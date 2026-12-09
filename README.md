@@ -3,6 +3,11 @@ Excel-based analysis of support ticket data using pivot tables, formulas, and da
 ## Overview
 Analysis of support ticket data to understand ticket volume,
 resolution performance, and common issue categories.
+## Dashboard Preview
+![Dashboard](dashboard.png)
+
+## Pivot Tables
+![Pivot Tables](pivottables.png)
 
 ## Objective
 - Identify peak ticket volumes by day/month
