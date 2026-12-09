@@ -32,4 +32,4 @@ resolution performance, and common issue categories.
 - `screenshots/`: ![Dashboard](screenshots/dashboard.png)
 
 ## Author
-Your Name | LinkedIn link | Email
+Vaishno Das| vaishno9646@gmail.com
