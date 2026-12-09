@@ -24,16 +24,20 @@ resolution performance, and common issue categories.
 - Columns: ID Ticket, Date (Fecha), Employee ID, Agent ID, Request Category, Issue Type, Severity, Priority, Resolution Time (Days), Satisfaction Rate)
 
 ## Tools & Techniques Used
+
 - Microsoft Excel
 - Pivot Tables and Pivot Charts
-- Formulas (VLOOKUP/XLOOKUP, COUNTIF, SUMIF, IF)
-- Data cleaning (removing duplicates, handling blanks)
-- Dashboard with slicers
+- Slicers (Year, Priority, Severity)
+- Data cleaning and sorting
+- KPI cards and dashboard design
 
 ## Key Insights
-1. Most tickets come from: ...
-2. Average resolution time is: ...
-3. Highest-priority issues are: ...
+
+- Analyzed 97,498 IT support tickets raised by 2,000 employees and handled by 50 agents (2016-2020)
+- Average resolution time is 4.55 days
+- Average customer satisfaction rate is 4.10 out of 5**
+- Ticket volume shows a steady upward trend over the years
+- "System" and "Software" are among the top request categories
 
 ## Files
 - `Ticket_Analysis.xlsx`: main workbook
